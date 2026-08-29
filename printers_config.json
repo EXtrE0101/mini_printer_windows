@@ -1,0 +1,14 @@
+{
+  "saved_printers": [
+    {
+      "name": "WalkPrint (Bluetooth)",
+      "mac": "COM3",
+      "protocol": "escpos"
+    }
+  ],
+  "last_connected_mac": "COM3",
+  "default_protocol": "escpos",
+  "default_energy": 120,
+  "packet_delay_ms": 8,
+  "end_feed_lines": 6
+}
